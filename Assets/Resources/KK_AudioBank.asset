@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb6362193712649dc80edb127daebc2b, type: 3}
+  m_Name: KK_AudioBank
+  m_EditorClassIdentifier: KnockoutKing::KnockoutKing.Audio.AudioBank
+  PunchSwing: {fileID: 8300000, guid: 991b096dbddda4062bf3d9fb81c64a4c, type: 3}
+  Hits:
+  - {fileID: 8300000, guid: dcc55df102eba483590bc1ba49dde684, type: 3}
+  - {fileID: 8300000, guid: f3a5437fbb559497ab96bac541f90f82, type: 3}
+  - {fileID: 8300000, guid: af948e5aa49544da3a74d09b9e9f4042, type: 3}
+  Whoosh: {fileID: 8300000, guid: d5c7770d80049407fa0a151d36f5f0eb, type: 3}
+  Jump: {fileID: 8300000, guid: a96d844cdadd840738cd7aa6aaa3ebfc, type: 3}
+  Land: {fileID: 8300000, guid: e6ea6f9c75e444f8b9ffa36a09b3a9d0, type: 3}
+  BouncePad: {fileID: 8300000, guid: 2c226d2af4b55474abdcc09fde58fc0d, type: 3}
+  Bumper: {fileID: 8300000, guid: 9b0522cb7916d4028842e9331216860e, type: 3}
+  KnockedOut: {fileID: 8300000, guid: 667ba25ebcaef4c21a62b2974673a71e, type: 3}
+  Count: {fileID: 8300000, guid: 5cfe17626cf3a4b58bbfe2869a1b4dcc, type: 3}
+  Go: {fileID: 8300000, guid: b5fa63116fd2d4cc2893e4e490a702f7, type: 3}
+  Victory: {fileID: 8300000, guid: 60bbdee667b8b4b7f99949b08be05a75, type: 3}
+  Defeat: {fileID: 8300000, guid: b3d473d683ec04c948321bb3a0aa8404, type: 3}
+  Click: {fileID: 8300000, guid: 63998c716eab84ef1977897581328c74, type: 3}
+  MenuMusic: {fileID: 8300000, guid: 282a3ffac75dc4086809f13a77fe4dba, type: 3}
+  BattleMusic: {fileID: 8300000, guid: e7af59e4092cb4ff3b9728d8237200f7, type: 3}
+  MusicVolume: 0.45

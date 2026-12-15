@@ -1,0 +1,14 @@
+{
+    "name": "KnockoutKing",
+    "rootNamespace": "KnockoutKing",
+    "references": [
+        "Unity.InputSystem",
+        "UnityEngine.UI",
+        "Fusion.Unity"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "autoReferenced": true,
+    "noEngineReferences": false
+}
